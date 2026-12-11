@@ -343,6 +343,7 @@ function App() {
                 title: 'Frontend',
                 tools: [
                   ['N', 'Next.js'],
+                  ['V', 'Vite'],
                   ['⚛', 'React'],
                   ['5', 'HTML'],
                   ['#', 'CSS'],
@@ -357,6 +358,7 @@ function App() {
                   ['Py', 'Python'],
                   ['C#', 'C#'],
                   ['JS', 'JavaScript'],
+                  ['TS', 'TypeScript · learning'],
                 ],
               },
               {
@@ -365,9 +367,20 @@ function App() {
                 title: 'Data & workflow',
                 tools: [
                   ['≋', 'MySQL'],
+                  ['Pg', 'PostgreSQL · learning'],
                   ['M', 'MongoDB'],
                   ['ϟ', 'Supabase'],
                   ['⑂', 'Git'],
+                ],
+              },
+              {
+                icon: <Code2 />,
+                label: '04 / EXPANDING MY TOOLKIT',
+                title: 'APIs & Mobile',
+                tools: [
+                  ['API', 'API development · learning'],
+                  ['Dart', 'Dart · learning'],
+                  ['Flutter', 'Flutter · learning'],
                 ],
               },
             ].map((g) => (

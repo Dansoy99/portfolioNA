@@ -1057,8 +1057,13 @@ button {
   color: var(--muted);
 }
 .tool-list b {
-  width: 26px;
+  min-width: 26px;
+  width: max-content;
   height: 26px;
+  padding: 0 5px;
+  box-sizing: border-box;
+  flex: 0 0 auto;
+  white-space: nowrap;
   display: grid;
   place-items: center;
   border-radius: 6px;
